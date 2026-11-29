@@ -137,15 +137,19 @@ HTND#77 and HTND#82 belong to HTN-40; both are listed in the table above).
 | [HTND#114](https://github.com/HoosatNetwork/HTND/pull/114) | Test: `TestIBDWithPruning` waits until the pruning point UTXO set is served (failed on Windows and macOS) | Merged 2026-11-15 into 2.19.1 (3e997861d) — released in v2.19.1 (17 November 2026) |
 | [HTND#120](https://github.com/HoosatNetwork/HTND/pull/120) | htnwallet: stop rescanning every used address on every sync | Merged 2026-11-19 into 2.19.2 (81a7d368a) — not yet released |
 | [HTND#121](https://github.com/HoosatNetwork/HTND/pull/121) | htnwallet: one forced sync for a burst of broadcasts | Merged 2026-11-19 into 2.19.2 (454e9a459) — not yet released |
-| [HTND#122](https://github.com/HoosatNetwork/HTND/pull/122) | htnwallet: recover address allocation from an impossible last used index | Submitted 2026-11-26 — open |
-| [HTND#123](https://github.com/HoosatNetwork/HTND/pull/123) | htnwallet: apply the ML-DSA-44 activation rule to ShowAddresses | Submitted 2026-11-26 — open |
-| [HTND#124](https://github.com/HoosatNetwork/HTND/pull/124) | htnwallet: keep ML-DSA-44 coins received before activation out of sends | Submitted 2026-11-26 — open |
-| [HTND#125](https://github.com/HoosatNetwork/HTND/pull/125) | htnwallet: reserve a change index only when a send leaves the daemon | Submitted 2026-11-26 — open |
-| [HTND#126](https://github.com/HoosatNetwork/HTND/pull/126) | htnwallet: poll the recent address batches once per node cache time | Submitted 2026-11-26 — open |
-| [HTND#127](https://github.com/HoosatNetwork/HTND/pull/127) | htnwallet: keep the change of a mixed ML-DSA-44 send in ML-DSA-44 | Submitted 2026-11-26 — open |
-| [HTND#128](https://github.com/HoosatNetwork/HTND/pull/128) | htnwallet: keep implicit compounds from downgrading ML-DSA-44 coins | Submitted 2026-11-26 — open |
-| [HTND#129](https://github.com/HoosatNetwork/HTND/pull/129) | htnwallet: report ML-DSA-44 scan gaps | Submitted 2026-11-26 — open |
-| [HTND#130](https://github.com/HoosatNetwork/HTND/pull/130) | htnwallet: generate ML-DSA-44 keys past the indexes in use | Submitted 2026-11-26 — open |
+| [HTND#122](https://github.com/HoosatNetwork/HTND/pull/122) | htnwallet: recover address allocation from an impossible last used index | Merged 2026-11-29 into 2.19.2 (a0d1099be) — not yet released |
+| [HTND#123](https://github.com/HoosatNetwork/HTND/pull/123) | htnwallet: apply the ML-DSA-44 activation rule to ShowAddresses | Merged 2026-11-29 into 2.19.2 (0c8655c7d) — not yet released |
+| [HTND#124](https://github.com/HoosatNetwork/HTND/pull/124) | htnwallet: keep ML-DSA-44 coins received before activation out of sends | Merged 2026-11-29 into 2.19.2 (a338906f7) — not yet released |
+| [HTND#125](https://github.com/HoosatNetwork/HTND/pull/125) | htnwallet: reserve a change index only when a send leaves the daemon | Merged 2026-11-29 into 2.19.2 (5c20e3190) — not yet released |
+| [HTND#126](https://github.com/HoosatNetwork/HTND/pull/126) | htnwallet: poll the recent address batches once per node cache time | Merged 2026-11-29 into 2.19.2 (254643e56) — not yet released |
+| [HTND#127](https://github.com/HoosatNetwork/HTND/pull/127) | htnwallet: keep the change of a mixed ML-DSA-44 send in ML-DSA-44 | Merged 2026-11-29 into 2.19.2 (08ed3ba5e) — not yet released |
+| [HTND#128](https://github.com/HoosatNetwork/HTND/pull/128) | htnwallet: keep implicit compounds from downgrading ML-DSA-44 coins | Merged 2026-11-29 into 2.19.2 (42dea0295) — not yet released |
+| [HTND#129](https://github.com/HoosatNetwork/HTND/pull/129) | htnwallet: report ML-DSA-44 scan gaps | Merged 2026-11-29 into 2.19.2 (0ddd288c0) — not yet released |
+| [HTND#130](https://github.com/HoosatNetwork/HTND/pull/130) | htnwallet: generate ML-DSA-44 keys past the indexes in use | Merged 2026-11-29 into 2.19.2 (0739161e0) — not yet released |
+| [HTND#131](https://github.com/HoosatNetwork/HTND/pull/131) | htnwallet: wait after a rate-limited auto-compound broadcast | Submitted 2026-11-29 — open |
+| [HTND#132](https://github.com/HoosatNetwork/HTND/pull/132) | htnwallet: name the flag when a hidden prompt has no terminal | Submitted 2026-11-29 — open |
+| [HTND#133](https://github.com/HoosatNetwork/HTND/pull/133) | htnwallet: explain the ML-DSA-44 multisig backup in dump-unencrypted-data | Submitted 2026-11-29 — open |
+| [HTND#134](https://github.com/HoosatNetwork/HTND/pull/134) | htnwallet: require a spacing choice for unevenly spaced mnemonics | Submitted 2026-11-29 — open |
 | [bridge#16](https://github.com/HoosatNetwork/htn-stratum-bridge/pull/16) | Register for new-template notifications again after the node restarts | Submitted 2026-11-02 — open |
 | [bridge#19](https://github.com/HoosatNetwork/htn-stratum-bridge/pull/19) | Keep the address when a worker name follows another separator | Submitted 2026-11-21 — open |
 | [bridge#20](https://github.com/HoosatNetwork/htn-stratum-bridge/pull/20) | Answer an invalid wallet with a JSON-RPC error before closing | Submitted 2026-11-21 — open |
