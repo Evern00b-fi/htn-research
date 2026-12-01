@@ -17,8 +17,8 @@ developers can accept or reject on its own. The Hoosat developers decide what go
 ## What is better now
 
 The latest releases are **HTND v2.19.1** (17 November 2026) and **htn-stratum-bridge v1.9.0** (8 November 2026).
-Update your node and your bridge to get these changes. Two more wallet fixes are merged into the 2.19.2 branch and ship
-with the next HTND release; they are listed under the next heading.
+Update your node and your bridge to get these changes. Sixteen wallet pull requests merged into 2.19.2 ship with the
+next HTND release (next heading).
 
 **Mining**
 
@@ -67,10 +67,10 @@ stopping a busy node, a safe pruning clean-up, 342.9 MB less memory per node) an
   address every 2 seconds: after the first full scan it checks recent addresses on every sync and older ones in
   batches ([#120](https://github.com/HoosatNetwork/HTND/pull/120)). A burst of sends now
   leads to one extra sync instead of one per send ([#121](https://github.com/HoosatNetwork/HTND/pull/121)).
-- 🔀 Merged into 2.19.2 — **ML-DSA-44 activation wallet fixes** plus three others
-  ([#122](https://github.com/HoosatNetwork/HTND/pull/122)–[#130](https://github.com/HoosatNetwork/HTND/pull/130));
-  four more in review ([#131](https://github.com/HoosatNetwork/HTND/pull/131)–[#134](https://github.com/HoosatNetwork/HTND/pull/134);
-  details in [CHANGES.md](CHANGES.md)).
+- 🔀 Merged into 2.19.2 — **ML-DSA-44 activation wallet fixes** plus seven others
+  ([#122](https://github.com/HoosatNetwork/HTND/pull/122)–[#134](https://github.com/HoosatNetwork/HTND/pull/134)),
+  and review follow-ups
+  ([#136](https://github.com/HoosatNetwork/HTND/pull/136)); details in [CHANGES.md](CHANGES.md).
 - ✅ Released in v2.18.3, measurement next — **The pruning pause.** Every few hours each node stops processing blocks
   for minutes while it rebuilds its pruning data; on our nodes running v2.18.2 about 2–6 minutes per node. The check of
   the new data against its commitment, the longest part, now runs without stopping block processing

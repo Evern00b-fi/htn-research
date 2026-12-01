@@ -146,10 +146,11 @@ HTND#77 and HTND#82 belong to HTN-40; both are listed in the table above).
 | [HTND#128](https://github.com/HoosatNetwork/HTND/pull/128) | htnwallet: keep implicit compounds from downgrading ML-DSA-44 coins | Merged 2026-11-29 into 2.19.2 (42dea0295) — not yet released |
 | [HTND#129](https://github.com/HoosatNetwork/HTND/pull/129) | htnwallet: report ML-DSA-44 scan gaps | Merged 2026-11-29 into 2.19.2 (0ddd288c0) — not yet released |
 | [HTND#130](https://github.com/HoosatNetwork/HTND/pull/130) | htnwallet: generate ML-DSA-44 keys past the indexes in use | Merged 2026-11-29 into 2.19.2 (0739161e0) — not yet released |
-| [HTND#131](https://github.com/HoosatNetwork/HTND/pull/131) | htnwallet: wait after a rate-limited auto-compound broadcast | Submitted 2026-11-29 — open |
-| [HTND#132](https://github.com/HoosatNetwork/HTND/pull/132) | htnwallet: name the flag when a hidden prompt has no terminal | Submitted 2026-11-29 — open |
-| [HTND#133](https://github.com/HoosatNetwork/HTND/pull/133) | htnwallet: explain the ML-DSA-44 multisig backup in dump-unencrypted-data | Submitted 2026-11-29 — open |
-| [HTND#134](https://github.com/HoosatNetwork/HTND/pull/134) | htnwallet: require a spacing choice for unevenly spaced mnemonics | Submitted 2026-11-29 — open |
+| [HTND#131](https://github.com/HoosatNetwork/HTND/pull/131) | htnwallet: wait after a rate-limited auto-compound broadcast | Merged 2026-11-30 into 2.19.2 (2d7eda7a8) — not yet released |
+| [HTND#132](https://github.com/HoosatNetwork/HTND/pull/132) | htnwallet: name the flag when a hidden prompt has no terminal | Merged 2026-11-30 into 2.19.2 (550d28b4a) — not yet released |
+| [HTND#133](https://github.com/HoosatNetwork/HTND/pull/133) | htnwallet: explain the ML-DSA-44 multisig backup in dump-unencrypted-data | Merged 2026-11-30 into 2.19.2 (fab7af536) — not yet released |
+| [HTND#134](https://github.com/HoosatNetwork/HTND/pull/134) | htnwallet: require a spacing choice for unevenly spaced mnemonics | Merged 2026-11-30 into 2.19.2 (ca6caf6a2) — not yet released |
+| [HTND#136](https://github.com/HoosatNetwork/HTND/pull/136) | htnwallet: follow-ups to the code review of the 2.19.2 release | Merged 2026-11-30 into 2.19.2 (d57faffec) — not yet released |
 | [bridge#16](https://github.com/HoosatNetwork/htn-stratum-bridge/pull/16) | Register for new-template notifications again after the node restarts | Submitted 2026-11-02 — open |
 | [bridge#19](https://github.com/HoosatNetwork/htn-stratum-bridge/pull/19) | Keep the address when a worker name follows another separator | Submitted 2026-11-21 — open |
 | [bridge#20](https://github.com/HoosatNetwork/htn-stratum-bridge/pull/20) | Answer an invalid wallet with a JSON-RPC error before closing | Submitted 2026-11-21 — open |
