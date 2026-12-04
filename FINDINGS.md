@@ -153,6 +153,8 @@ HTND#77 and HTND#82 belong to HTN-40; both are listed in the table above).
 | [HTND#136](https://github.com/HoosatNetwork/HTND/pull/136) | htnwallet: follow-ups to the code review of the 2.19.2 release | Merged 2026-11-30 into 2.19.2 (d57faffec) — released in v2.19.2 (3 December 2026) |
 | [HTND#139](https://github.com/HoosatNetwork/HTND/pull/139) | htnwallet: follow-ups to the code review of #138 | Merged 2026-12-03 into 2.19.2 (64c31475b) — released in v2.19.2 (3 December 2026) |
 | [HTND#140](https://github.com/HoosatNetwork/HTND/pull/140) | htnwallet: import only cosigners' ML-DSA-44 keys, merge per chain | Submitted 2026-12-03 — open |
+| [HTND#141](https://github.com/HoosatNetwork/HTND/pull/141) | htnwallet: stop send and vote retrying a send refused for its mass | Submitted 2026-12-04 — open |
+| [HTND#142](https://github.com/HoosatNetwork/HTND/pull/142) | htnwallet: add protect, which moves HTN to an ML-DSA-44 address | Submitted 2026-12-04 — open |
 | [bridge#16](https://github.com/HoosatNetwork/htn-stratum-bridge/pull/16) | Register for new-template notifications again after the node restarts | Submitted 2026-11-02 — open |
 | [bridge#19](https://github.com/HoosatNetwork/htn-stratum-bridge/pull/19) | Keep the address when a worker name follows another separator | Submitted 2026-11-21 — open |
 | [bridge#20](https://github.com/HoosatNetwork/htn-stratum-bridge/pull/20) | Answer an invalid wallet with a JSON-RPC error before closing | Submitted 2026-11-21 — open |

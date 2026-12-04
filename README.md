@@ -31,8 +31,7 @@ Update to get these changes.
 **Wallet**
 
 - ✅ Released in v2.19.2 — **Lighter wallet syncing.** The wallet daemon no longer asks its node about every used
-  address every 2 seconds: after the first full scan it checks recent addresses once per node cache time (32 s) and
-  older ones in batches, and a burst of sends leads to one extra sync instead of one per send
+  address every 2 seconds: it checks recent addresses every 32 s and older ones in batches
   ([#120](https://github.com/HoosatNetwork/HTND/pull/120), [#121](https://github.com/HoosatNetwork/HTND/pull/121),
   [#126](https://github.com/HoosatNetwork/HTND/pull/126)). On one of our mainnet nodes with a small wallet,
   wallet-to-node traffic fell by about 89 %.
@@ -49,6 +48,8 @@ Update to get these changes.
   [#131](https://github.com/HoosatNetwork/HTND/pull/131), [#132](https://github.com/HoosatNetwork/HTND/pull/132),
   [#134](https://github.com/HoosatNetwork/HTND/pull/134)), plus follow-ups from code review
   ([#136](https://github.com/HoosatNetwork/HTND/pull/136), [#139](https://github.com/HoosatNetwork/HTND/pull/139)).
+- 🔄 In review — **Moving coins to ML-DSA-44.** `protect` moves HTN from classical addresses to a new ML-DSA-44
+  address of the same wallet ([#142](https://github.com/HoosatNetwork/HTND/pull/142)).
 
 **Running a node**
 
