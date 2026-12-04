@@ -16,9 +16,8 @@ developers can accept or reject on its own. The Hoosat developers decide what go
 
 ## What is better now
 
-The latest releases are **HTND v2.19.1** (17 November 2026) and **htn-stratum-bridge v1.9.0** (8 November 2026).
-Update your node and your bridge to get these changes. Sixteen wallet pull requests merged into 2.19.2 ship with the
-next HTND release (next heading).
+The latest releases are **HTND v2.19.2** (3 December 2026) and **htn-stratum-bridge v1.9.0** (8 November 2026).
+Update to get these changes.
 
 **Mining**
 
@@ -28,18 +27,32 @@ next HTND release (next heading).
 - ✅ Released in bridge v1.9.0 — A job is no longer replaced while a miner may still send results for it.
 - ✅ Released in bridge v1.9.0 — The bridge checks proof of work the same way on every CPU, as the node does since
   v2.18.3. Before, an unpatched Mac build rejected 101/183 real mainnet blocks.
-- ✅ Released in v2.19.0 — After the node restarts, a connected mining bridge (or any other program using the node's
-  RPC) is signed up for its notifications again automatically, so miners keep getting new jobs.
 
 **Wallet**
 
-- ✅ Released in v2.19.1 — htnwallet pays at least the minimum relay fee for a transaction's size, so heavy ML-DSA
-  multisig spends are not rejected by nodes ([#113](https://github.com/HoosatNetwork/HTND/pull/113)).
+- ✅ Released in v2.19.2 — **Lighter wallet syncing.** The wallet daemon no longer asks its node about every used
+  address every 2 seconds: after the first full scan it checks recent addresses once per node cache time (32 s) and
+  older ones in batches, and a burst of sends leads to one extra sync instead of one per send
+  ([#120](https://github.com/HoosatNetwork/HTND/pull/120), [#121](https://github.com/HoosatNetwork/HTND/pull/121),
+  [#126](https://github.com/HoosatNetwork/HTND/pull/126)). On one of our mainnet nodes with a small wallet,
+  wallet-to-node traffic fell by about 89 %.
+- ✅ Released in v2.19.2 — **ML-DSA-44 wallet fixes.** Coins received before activation no longer make sends fail;
+  mixed sends keep their change in ML-DSA-44; `auto-compound` no longer moves ML-DSA-44 coins back to secp256k1;
+  missing ML-DSA-44 keys are reported and can be generated past the indexes in use; a multisig backup explains what
+  restoring ML-DSA-44 addresses needs ([#123](https://github.com/HoosatNetwork/HTND/pull/123),
+  [#124](https://github.com/HoosatNetwork/HTND/pull/124), [#127](https://github.com/HoosatNetwork/HTND/pull/127)–[#130](https://github.com/HoosatNetwork/HTND/pull/130),
+  [#133](https://github.com/HoosatNetwork/HTND/pull/133)).
+- ✅ Released in v2.19.2 — **Fewer surprises.** A refused send no longer uses up a change address, a damaged last used
+  index no longer blocks sends, a mnemonic with doubled spaces asks which spacing to use instead of silently making a
+  different wallet, a missing terminal names the flag to use instead of crashing, and `auto-compound` waits out a
+  rate limit ([#122](https://github.com/HoosatNetwork/HTND/pull/122), [#125](https://github.com/HoosatNetwork/HTND/pull/125),
+  [#131](https://github.com/HoosatNetwork/HTND/pull/131), [#132](https://github.com/HoosatNetwork/HTND/pull/132),
+  [#134](https://github.com/HoosatNetwork/HTND/pull/134)), plus follow-ups from code review
+  ([#136](https://github.com/HoosatNetwork/HTND/pull/136), [#139](https://github.com/HoosatNetwork/HTND/pull/139)).
 
 **Running a node**
 
-- ✅ Released in v2.19.1 — **A node that keeps running.** A local error while a peer connects (for example a database
-  error) now disconnects that peer instead of stopping the whole node
+- ✅ Released in v2.19.1 — **A node that keeps running.** A local error while a peer connects now disconnects that peer instead of stopping the whole node
   ([#110](https://github.com/HoosatNetwork/HTND/pull/110)). A chain-changed notification that refers to blocks removed
   after a sync is skipped with a warning instead of stopping the node
   ([#111](https://github.com/HoosatNetwork/HTND/pull/111)).
@@ -48,29 +61,17 @@ next HTND release (next heading).
   ([#109](https://github.com/HoosatNetwork/HTND/pull/109)). The list of changed coins is prepared only when a client
   has subscribed to it, so no work is spent on it after every block when nobody listens
   ([#112](https://github.com/HoosatNetwork/HTND/pull/112)).
-- ✅ Released in v2.19.1 — A node started with the write-ahead log turned off (test mode) starts again
-  ([#107](https://github.com/HoosatNetwork/HTND/pull/107)), and two tests that failed on Windows or macOS pass again
-  ([#108](https://github.com/HoosatNetwork/HTND/pull/108), [#114](https://github.com/HoosatNetwork/HTND/pull/114)).
-- ✅ Released in v2.19.0 — The node logs the memory limit and garbage-collector setting it actually runs with, in the
-  log file as well as on screen.
-- ✅ Released in v2.19.0 — Once the ML-DSA signature upgrade is active, the mempool also counts ML-DSA signature
-  checks toward its standardness limit for P2SH inputs, as it already does for the older signature checks.
 
-Earlier releases (v2.18.3: a shorter pruning pause, no needless mini re-syncs, cleaner shutdowns, the same
+Earlier releases (v2.19.1 also: the wallet pays at least the minimum relay fee, so heavy ML-DSA multisig spends
+are accepted, and a test-mode node starts again; v2.19.0: a mining bridge is signed up for new jobs again after the
+node restarts, the log shows the memory settings in effect, and ML-DSA signature checks count toward the mempool limit;
+v2.18.3: a shorter pruning pause, no needless mini re-syncs, cleaner shutdowns, the same
 proof-of-work result on every CPU, a storage health summary in the log and smaller fixes; v2.18.2: no crash when
 stopping a busy node, a safe pruning clean-up, 342.9 MB less memory per node) and every change in detail:
 [CHANGES.md](CHANGES.md#by-release).
 
 ## What we are working on
 
-- 🔀 Merged into 2.19.2 — **Lighter wallet syncing.** The wallet daemon no longer asks its node about every used
-  address every 2 seconds: after the first full scan it checks recent addresses on every sync and older ones in
-  batches ([#120](https://github.com/HoosatNetwork/HTND/pull/120)). A burst of sends now
-  leads to one extra sync instead of one per send ([#121](https://github.com/HoosatNetwork/HTND/pull/121)).
-- 🔀 Merged into 2.19.2 — **ML-DSA-44 activation wallet fixes** plus seven others
-  ([#122](https://github.com/HoosatNetwork/HTND/pull/122)–[#134](https://github.com/HoosatNetwork/HTND/pull/134)),
-  and review follow-ups
-  ([#136](https://github.com/HoosatNetwork/HTND/pull/136)); details in [CHANGES.md](CHANGES.md).
 - ✅ Released in v2.18.3, measurement next — **The pruning pause.** Every few hours each node stops processing blocks
   for minutes while it rebuilds its pruning data; on our nodes running v2.18.2 about 2–6 minutes per node. The check of
   the new data against its commitment, the longest part, now runs without stopping block processing
