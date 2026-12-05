@@ -10,7 +10,7 @@ Every change we have sent to the Hoosat developers. Status checked against GitHu
 | 🧪 Being tested | Fix written; being measured before it is sent |
 | 📝 Proposed | Written up here; not yet sent |
 
-Totals on 5 December 2026: HTND pull requests 60 released, 7 in review, 1 closed; HTND issues 5 in review, 6 closed; bridge pull requests 4 released, 4 in review; htn-explorer pull requests 2 merged; htn-socket-server pull requests 1 in review; dnsseeder pull requests 2 merged.
+Totals on 5 December 2026: HTND pull requests 60 released, 3 merged, 5 in review, 1 closed; HTND issues 5 in review, 6 closed; bridge pull requests 4 released, 4 in review; htn-explorer pull requests 2 merged; htn-socket-server pull requests 1 in review; dnsseeder pull requests 2 merged.
 
 ## By release
 
@@ -232,9 +232,9 @@ Totals on 5 December 2026: HTND pull requests 60 released, 7 in review, 1 closed
 | `create --import` no longer silently derives a different wallet from a mnemonic written with doubled spaces or tabs; it asks which spacing to use | ✅ Released | v2.19.2 | [HTND#134](https://github.com/HoosatNetwork/HTND/pull/134) |
 | Follow-ups to the code review of the 2.19.2 release: a balance query waits for the node before it takes the wallet lock, a slow poll of recent addresses keeps its verification deadline, stored single-sig ML-DSA-44 key hashes are checked when the key pool grows, `import-mldsa44-keys` locks the keys file before reading it, plus smaller durability and test fixes | ✅ Released | v2.19.2 | [HTND#136](https://github.com/HoosatNetwork/HTND/pull/136) |
 | Follow-ups to the code review of #138: a canceled compound reserves nothing, address and coin requests wait for the node before they take the wallet lock, an unfunded compound drops inputs until the fee is covered, send-all to the next internal address reserves it, verification polls keep their deadlines, and an imported wallet tracks every address form it hands out | ✅ Released | v2.19.2 | [HTND#139](https://github.com/HoosatNetwork/HTND/pull/139) |
-| `import-mldsa44-keys` stores only other cosigners' ML-DSA-44 key hashes and merges each chain separately, so no chain gets shorter | 🔄 In review | — | [HTND#140](https://github.com/HoosatNetwork/HTND/pull/140) |
-| `send` and `vote` stop retrying a send the node refused for its mass, instead of sending the same transaction again | 🔄 In review | — | [HTND#141](https://github.com/HoosatNetwork/HTND/pull/141) |
-| A new `protect` command moves the HTN on a wallet's Schnorr or ECDSA addresses to a new ML-DSA-44 address of the same wallet. It shows the plan first and checks every transaction before signing | 🔄 In review | — | [HTND#142](https://github.com/HoosatNetwork/HTND/pull/142) |
+| `import-mldsa44-keys` stores only other cosigners' ML-DSA-44 key hashes and merges each chain separately, so no chain gets shorter | 🔀 Merged | 2.19.3 | [HTND#140](https://github.com/HoosatNetwork/HTND/pull/140) |
+| `send` and `vote` stop retrying a send the node refused for its mass, instead of sending the same transaction again | 🔀 Merged | 2.19.3 | [HTND#141](https://github.com/HoosatNetwork/HTND/pull/141) |
+| A new `protect` command moves the HTN on a wallet's Schnorr or ECDSA addresses to a new ML-DSA-44 address of the same wallet. It shows the plan first and checks every transaction before signing | 🔀 Merged | 2.19.3 | [HTND#142](https://github.com/HoosatNetwork/HTND/pull/142) |
 | Proposal: turn the full test suite back on for pull requests in small steps, add a separate run of the long tests, keep the Go version and CI actions current, and a routine any contributor can follow when a test fails | 🔄 In review | — | [HTND#115](https://github.com/HoosatNetwork/HTND/issues/115) |
 | The explorer's socket server keeps reading new blocks while it fetches block details, so it no longer falls behind and gets disconnected during catch-up | 🔄 In review | — | [htn-socket-server#1](https://github.com/HoosatNetwork/htn-socket-server/pull/1) |
 | Open explorer pages rejoin live updates after a reconnect, so new blocks keep arriving without a page reload | 🔀 Merged | main | [htn-explorer#12](https://github.com/HoosatNetwork/htn-explorer/pull/12) |
