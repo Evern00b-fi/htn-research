@@ -48,8 +48,8 @@ Update to get these changes.
   [#131](https://github.com/HoosatNetwork/HTND/pull/131), [#132](https://github.com/HoosatNetwork/HTND/pull/132),
   [#134](https://github.com/HoosatNetwork/HTND/pull/134)), plus follow-ups from code review
   ([#136](https://github.com/HoosatNetwork/HTND/pull/136), [#139](https://github.com/HoosatNetwork/HTND/pull/139)).
-- 🔄 In review — **Moving coins to ML-DSA-44.** `protect` moves HTN from classical addresses to a new ML-DSA-44
-  address of the same wallet ([#142](https://github.com/HoosatNetwork/HTND/pull/142)).
+- 🔀 Merged into 2.19.3 — **Moving coins to ML-DSA-44.** `protect` moves HTN from classical addresses to a new
+  ML-DSA-44 address of the same wallet ([#140](https://github.com/HoosatNetwork/HTND/pull/140), [#141](https://github.com/HoosatNetwork/HTND/pull/141), [#142](https://github.com/HoosatNetwork/HTND/pull/142)).
 
 **Running a node**
 
