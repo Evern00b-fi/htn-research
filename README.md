@@ -49,7 +49,7 @@ Update to get these changes.
   [#134](https://github.com/HoosatNetwork/HTND/pull/134)), plus follow-ups from code review
   ([#136](https://github.com/HoosatNetwork/HTND/pull/136), [#139](https://github.com/HoosatNetwork/HTND/pull/139)).
 - 🔀 Merged into 2.19.3 — **Moving coins to ML-DSA-44.** `protect` moves HTN from classical addresses to a new
-  ML-DSA-44 address of the same wallet ([#140](https://github.com/HoosatNetwork/HTND/pull/140), [#141](https://github.com/HoosatNetwork/HTND/pull/141), [#142](https://github.com/HoosatNetwork/HTND/pull/142)).
+  ML-DSA-44 address of the same wallet ([#140](https://github.com/HoosatNetwork/HTND/pull/140), [#141](https://github.com/HoosatNetwork/HTND/pull/141), [#142](https://github.com/HoosatNetwork/HTND/pull/142), [#143](https://github.com/HoosatNetwork/HTND/pull/143)).
 
 **Running a node**
 
@@ -105,9 +105,10 @@ stopping a busy node, a safe pruning clean-up, 342.9 MB less memory per node) an
   [dnsseeder #2](https://github.com/HoosatNetwork/dnsseeder/pull/2)).
 - 🔀 / 🔄 **Explorer.** Merged: open explorer pages rejoin live updates after a reconnect and keep the blocks they
   already show ([htn-explorer #12](https://github.com/HoosatNetwork/htn-explorer/pull/12),
-  [htn-explorer #13](https://github.com/HoosatNetwork/htn-explorer/pull/13)). In review: the socket server keeps
-  reading new blocks while it fetches block details, so it no longer falls behind and gets disconnected during
-  catch-up ([htn-socket-server #1](https://github.com/HoosatNetwork/htn-socket-server/pull/1)).
+  [htn-explorer #13](https://github.com/HoosatNetwork/htn-explorer/pull/13)). In review: the socket server no longer falls behind during catch-up
+  ([htn-socket-server #1](https://github.com/HoosatNetwork/htn-socket-server/pull/1)), and the Addresses page shows
+  the post-quantum (ML-DSA) address share ([htn-explorer #14](https://github.com/HoosatNetwork/htn-explorer/pull/14),
+  [htn-rest-server #7](https://github.com/HoosatNetwork/htn-rest-server/pull/7)).
 - 🔄 **Smaller fixes:** a script-builder fix
   ([#63](https://github.com/HoosatNetwork/HTND/pull/63)), a proposal to turn the full test suite back on in CI
   with a routine any contributor can follow ([#115](https://github.com/HoosatNetwork/HTND/issues/115)) and a proposal that a node already listening for RPC on its

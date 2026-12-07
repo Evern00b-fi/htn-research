@@ -155,7 +155,7 @@ HTND#77 and HTND#82 belong to HTN-40; both are listed in the table above).
 | [HTND#140](https://github.com/HoosatNetwork/HTND/pull/140) | htnwallet: import only cosigners' ML-DSA-44 keys, merge per chain | Merged 2026-12-05 into 2.19.3 (4a030db38) |
 | [HTND#141](https://github.com/HoosatNetwork/HTND/pull/141) | htnwallet: stop send and vote retrying a send refused for its mass | Merged 2026-12-05 into 2.19.3 (8f443ead0) |
 | [HTND#142](https://github.com/HoosatNetwork/HTND/pull/142) | htnwallet: add protect, which moves HTN to an ML-DSA-44 address | Merged 2026-12-05 into 2.19.3 (ee81f4e06) |
-| [HTND#143](https://github.com/HoosatNetwork/HTND/pull/143) | htnwallet: resolve the #141/#142 merge so 2.19.3 builds | Submitted 2026-12-05 — open |
+| [HTND#143](https://github.com/HoosatNetwork/HTND/pull/143) | htnwallet: resolve the #141/#142 merge so 2.19.3 builds | Merged 2026-12-06 into 2.19.3 (60220456b) |
 | [bridge#16](https://github.com/HoosatNetwork/htn-stratum-bridge/pull/16) | Register for new-template notifications again after the node restarts | Submitted 2026-11-02 — open |
 | [bridge#19](https://github.com/HoosatNetwork/htn-stratum-bridge/pull/19) | Keep the address when a worker name follows another separator | Submitted 2026-11-21 — open |
 | [bridge#20](https://github.com/HoosatNetwork/htn-stratum-bridge/pull/20) | Answer an invalid wallet with a JSON-RPC error before closing | Submitted 2026-11-21 — open |
@@ -164,6 +164,8 @@ HTND#77 and HTND#82 belong to HTN-40; both are listed in the table above).
 | [htn-socket-server#1](https://github.com/HoosatNetwork/htn-socket-server/pull/1) | Explorer socket server: keep reading new blocks while block details are fetched | Submitted 2026-11-14 — open |
 | [htn-explorer#12](https://github.com/HoosatNetwork/htn-explorer/pull/12) | Explorer: rejoin live updates after a reconnect | Merged 2026-11-24 into main (951dbd99d) |
 | [htn-explorer#13](https://github.com/HoosatNetwork/htn-explorer/pull/13) | Explorer: keep the shown blocks when the last-blocks reply arrives again | Merged 2026-11-25 into main (05fa19eee) |
+| [htn-explorer#14](https://github.com/HoosatNetwork/htn-explorer/pull/14) | Explorer: show the share of post-quantum (ML-DSA) addresses | Submitted 2026-12-06 — open |
+| [htn-rest-server#7](https://github.com/HoosatNetwork/htn-rest-server/pull/7) | REST server: add GET /addresses/types/summary, balances per address type | Submitted 2026-12-06 — open |
 
 ## Not included (not yet decision-ready)
 

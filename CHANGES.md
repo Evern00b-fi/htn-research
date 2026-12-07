@@ -240,6 +240,8 @@ Totals on 7 December 2026: HTND pull requests 60 released, 4 merged, 4 in review
 | The explorer's socket server keeps reading new blocks while it fetches block details, so it no longer falls behind and gets disconnected during catch-up | 🔄 In review | — | [htn-socket-server#1](https://github.com/HoosatNetwork/htn-socket-server/pull/1) |
 | Open explorer pages rejoin live updates after a reconnect, so new blocks keep arriving without a page reload | 🔀 Merged | main | [htn-explorer#12](https://github.com/HoosatNetwork/htn-explorer/pull/12) |
 | After a reconnect, open explorer pages keep the blocks they already show instead of dropping back to the socket server's last 10 | 🔀 Merged | main | [htn-explorer#13](https://github.com/HoosatNetwork/htn-explorer/pull/13) |
+| The explorer's Addresses page shows how many addresses and how much HTN use post-quantum (ML-DSA) addresses | 🔄 In review | — | [htn-explorer#14](https://github.com/HoosatNetwork/htn-explorer/pull/14) |
+| A new REST endpoint, `GET /addresses/types/summary`, returns the address count and balance per address type | 🔄 In review | — | [htn-rest-server#7](https://github.com/HoosatNetwork/htn-rest-server/pull/7) |
 
 ## Proposed, not yet sent
 
