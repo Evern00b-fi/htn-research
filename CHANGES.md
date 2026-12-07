@@ -1,6 +1,6 @@
 # Changes by area
 
-Every change we have sent to the Hoosat developers. Status checked against GitHub on 5 December 2026.
+Every change we have sent to the Hoosat developers. Status checked against GitHub on 7 December 2026.
 
 | Mark | Meaning |
 |---|---|
@@ -10,7 +10,7 @@ Every change we have sent to the Hoosat developers. Status checked against GitHu
 | 🧪 Being tested | Fix written; being measured before it is sent |
 | 📝 Proposed | Written up here; not yet sent |
 
-Totals on 5 December 2026: HTND pull requests 60 released, 3 merged, 5 in review, 1 closed; HTND issues 5 in review, 6 closed; bridge pull requests 4 released, 4 in review; htn-explorer pull requests 2 merged; htn-socket-server pull requests 1 in review; dnsseeder pull requests 2 merged.
+Totals on 7 December 2026: HTND pull requests 60 released, 4 merged, 4 in review, 1 closed; HTND issues 5 in review, 6 closed; bridge pull requests 4 released, 4 in review; htn-explorer pull requests 2 merged, 1 in review; htn-rest-server pull requests 1 in review; htn-socket-server pull requests 1 in review; dnsseeder pull requests 2 merged.
 
 ## By release
 
@@ -235,7 +235,7 @@ Totals on 5 December 2026: HTND pull requests 60 released, 3 merged, 5 in review
 | `import-mldsa44-keys` stores only other cosigners' ML-DSA-44 key hashes and merges each chain separately, so no chain gets shorter | 🔀 Merged | 2.19.3 | [HTND#140](https://github.com/HoosatNetwork/HTND/pull/140) |
 | `send` and `vote` stop retrying a send the node refused for its mass, instead of sending the same transaction again | 🔀 Merged | 2.19.3 | [HTND#141](https://github.com/HoosatNetwork/HTND/pull/141) |
 | A new `protect` command moves the HTN on a wallet's Schnorr or ECDSA addresses to a new ML-DSA-44 address of the same wallet. It shows the plan first and checks every transaction before signing | 🔀 Merged | 2.19.3 | [HTND#142](https://github.com/HoosatNetwork/HTND/pull/142) |
-| The 2.19.3 wallet code builds again after #141 and #142 were merged together: a duplicated call left by the merge is removed | 🔄 In review | — | [HTND#143](https://github.com/HoosatNetwork/HTND/pull/143) |
+| The 2.19.3 wallet code builds again after #141 and #142 were merged together: a duplicated call left by the merge is removed | 🔀 Merged | 2.19.3 | [HTND#143](https://github.com/HoosatNetwork/HTND/pull/143) |
 | Proposal: turn the full test suite back on for pull requests in small steps, add a separate run of the long tests, keep the Go version and CI actions current, and a routine any contributor can follow when a test fails | 🔄 In review | — | [HTND#115](https://github.com/HoosatNetwork/HTND/issues/115) |
 | The explorer's socket server keeps reading new blocks while it fetches block details, so it no longer falls behind and gets disconnected during catch-up | 🔄 In review | — | [htn-socket-server#1](https://github.com/HoosatNetwork/htn-socket-server/pull/1) |
 | Open explorer pages rejoin live updates after a reconnect, so new blocks keep arriving without a page reload | 🔀 Merged | main | [htn-explorer#12](https://github.com/HoosatNetwork/htn-explorer/pull/12) |
