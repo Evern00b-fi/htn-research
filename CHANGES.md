@@ -1,6 +1,6 @@
 # Changes by area
 
-Every change we have sent to the Hoosat developers. Status checked against GitHub on 7 December 2026.
+Every change we have sent to the Hoosat developers. Status checked against GitHub on 9 December 2026.
 
 | Mark | Meaning |
 |---|---|
@@ -10,7 +10,7 @@ Every change we have sent to the Hoosat developers. Status checked against GitHu
 | 🧪 Being tested | Fix written; being measured before it is sent |
 | 📝 Proposed | Written up here; not yet sent |
 
-Totals on 7 December 2026: HTND pull requests 60 released, 4 merged, 4 in review, 1 closed; HTND issues 5 in review, 6 closed; bridge pull requests 4 released, 4 in review; htn-explorer pull requests 2 merged, 1 in review; htn-rest-server pull requests 1 in review; htn-socket-server pull requests 1 in review; dnsseeder pull requests 2 merged.
+Totals on 9 December 2026: HTND pull requests 60 released, 4 merged, 5 in review, 1 closed; HTND issues 5 in review, 6 closed; bridge pull requests 4 released, 4 in review; htn-explorer pull requests 2 merged, 1 in review; htn-rest-server pull requests 1 in review; htn-socket-server pull requests 1 in review; dnsseeder pull requests 2 merged.
 
 ## By release
 
