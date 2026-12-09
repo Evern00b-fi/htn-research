@@ -10,7 +10,7 @@ Every change we have sent to the Hoosat developers. Status checked against GitHu
 | 🧪 Being tested | Fix written; being measured before it is sent |
 | 📝 Proposed | Written up here; not yet sent |
 
-Totals on 9 December 2026: HTND pull requests 60 released, 4 merged, 5 in review, 1 closed; HTND issues 5 in review, 6 closed; bridge pull requests 4 released, 4 in review; htn-explorer pull requests 2 merged, 1 in review; htn-rest-server pull requests 1 in review; htn-socket-server pull requests 1 in review; dnsseeder pull requests 2 merged.
+Totals on 9 December 2026: HTND pull requests 60 released, 5 merged, 4 in review, 1 closed; HTND issues 5 in review, 6 closed; bridge pull requests 4 released, 4 in review; htn-explorer pull requests 3 merged; htn-rest-server pull requests 1 merged; htn-socket-server pull requests 1 in review; dnsseeder pull requests 2 merged.
 
 ## By release
 
@@ -236,12 +236,13 @@ Totals on 9 December 2026: HTND pull requests 60 released, 4 merged, 5 in review
 | `send` and `vote` stop retrying a send the node refused for its mass, instead of sending the same transaction again | 🔀 Merged | 2.19.3 | [HTND#141](https://github.com/HoosatNetwork/HTND/pull/141) |
 | A new `protect` command moves the HTN on a wallet's Schnorr or ECDSA addresses to a new ML-DSA-44 address of the same wallet. It shows the plan first and checks every transaction before signing | 🔀 Merged | 2.19.3 | [HTND#142](https://github.com/HoosatNetwork/HTND/pull/142) |
 | The 2.19.3 wallet code builds again after #141 and #142 were merged together: a duplicated call left by the merge is removed | 🔀 Merged | 2.19.3 | [HTND#143](https://github.com/HoosatNetwork/HTND/pull/143) |
+| `protect` checks every transaction against the wallet daemon's own fee rule before signing, refuses anything but a plain payment, and drops the smallest coin when a compound cannot pay its fee | 🔀 Merged | 2.19.3 | [HTND#145](https://github.com/HoosatNetwork/HTND/pull/145) |
 | Proposal: turn the full test suite back on for pull requests in small steps, add a separate run of the long tests, keep the Go version and CI actions current, and a routine any contributor can follow when a test fails | 🔄 In review | — | [HTND#115](https://github.com/HoosatNetwork/HTND/issues/115) |
 | The explorer's socket server keeps reading new blocks while it fetches block details, so it no longer falls behind and gets disconnected during catch-up | 🔄 In review | — | [htn-socket-server#1](https://github.com/HoosatNetwork/htn-socket-server/pull/1) |
 | Open explorer pages rejoin live updates after a reconnect, so new blocks keep arriving without a page reload | 🔀 Merged | main | [htn-explorer#12](https://github.com/HoosatNetwork/htn-explorer/pull/12) |
 | After a reconnect, open explorer pages keep the blocks they already show instead of dropping back to the socket server's last 10 | 🔀 Merged | main | [htn-explorer#13](https://github.com/HoosatNetwork/htn-explorer/pull/13) |
-| The explorer's Addresses page shows how many addresses and how much HTN use post-quantum (ML-DSA) addresses | 🔄 In review | — | [htn-explorer#14](https://github.com/HoosatNetwork/htn-explorer/pull/14) |
-| A new REST endpoint, `GET /addresses/types/summary`, returns the address count and balance per address type | 🔄 In review | — | [htn-rest-server#7](https://github.com/HoosatNetwork/htn-rest-server/pull/7) |
+| The explorer's Addresses page shows how many addresses and how much HTN use post-quantum (ML-DSA) addresses | 🔀 Merged | main | [htn-explorer#14](https://github.com/HoosatNetwork/htn-explorer/pull/14) |
+| A new REST endpoint, `GET /addresses/types/summary`, returns the address count and balance per address type | 🔀 Merged | main | [htn-rest-server#7](https://github.com/HoosatNetwork/htn-rest-server/pull/7) |
 
 ## Proposed, not yet sent
 
