@@ -16,7 +16,7 @@ developers can accept or reject on its own. The Hoosat developers decide what go
 
 ## What is better now
 
-The latest releases are **HTND v2.19.2** (3 December 2026) and **htn-stratum-bridge v1.9.0** (8 November 2026).
+The latest releases are **HTND v2.19.3** (9 December 2026) and **htn-stratum-bridge v1.9.0** (8 November 2026).
 Update to get these changes.
 
 **Mining**
@@ -48,7 +48,7 @@ Update to get these changes.
   [#131](https://github.com/HoosatNetwork/HTND/pull/131), [#132](https://github.com/HoosatNetwork/HTND/pull/132),
   [#134](https://github.com/HoosatNetwork/HTND/pull/134)), plus follow-ups from code review
   ([#136](https://github.com/HoosatNetwork/HTND/pull/136), [#139](https://github.com/HoosatNetwork/HTND/pull/139)).
-- 🔀 Merged into 2.19.3 — **Moving coins to ML-DSA-44.** `protect` moves HTN from classical addresses to a new
+- ✅ Released in v2.19.3 — **Moving coins to ML-DSA-44.** `protect` moves HTN from classical addresses to a new
   ML-DSA-44 address of the same wallet ([#140](https://github.com/HoosatNetwork/HTND/pull/140), [#141](https://github.com/HoosatNetwork/HTND/pull/141), [#142](https://github.com/HoosatNetwork/HTND/pull/142), [#143](https://github.com/HoosatNetwork/HTND/pull/143), [#145](https://github.com/HoosatNetwork/HTND/pull/145)).
 
 **Running a node**
