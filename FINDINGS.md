@@ -157,7 +157,7 @@ HTND#77 and HTND#82 belong to HTN-40; both are listed in the table above).
 | [HTND#142](https://github.com/HoosatNetwork/HTND/pull/142) | htnwallet: add protect, which moves HTN to an ML-DSA-44 address | Merged 2026-12-05 into 2.19.3 (ee81f4e06) — released in v2.19.3 (9 December 2026) |
 | [HTND#143](https://github.com/HoosatNetwork/HTND/pull/143) | htnwallet: resolve the #141/#142 merge so 2.19.3 builds | Merged 2026-12-06 into 2.19.3 (60220456b) — released in v2.19.3 (9 December 2026) |
 | [HTND#145](https://github.com/HoosatNetwork/HTND/pull/145) | htnwallet: fix the Major review findings of #144 in protect | Merged 2026-12-09 into 2.19.3 (7a59ce6a9) — released in v2.19.3 (9 December 2026) |
-| [HTND#150](https://github.com/HoosatNetwork/HTND/pull/150) | htnwallet: hide empty rows in balance -v | Submitted 2026-12-12 — open |
+| [HTND#150](https://github.com/HoosatNetwork/HTND/pull/150) | htnwallet: hide empty rows in balance -v | Merged 2026-12-14 into 2.20.1 (4564cbc38) |
 | [bridge#16](https://github.com/HoosatNetwork/htn-stratum-bridge/pull/16) | Register for new-template notifications again after the node restarts | Submitted 2026-11-02 — open |
 | [bridge#19](https://github.com/HoosatNetwork/htn-stratum-bridge/pull/19) | Keep the address when a worker name follows another separator | Submitted 2026-11-21 — open |
 | [bridge#20](https://github.com/HoosatNetwork/htn-stratum-bridge/pull/20) | Answer an invalid wallet with a JSON-RPC error before closing | Submitted 2026-11-21 — open |
