@@ -1,6 +1,6 @@
 # Changes by area
 
-Every change we have sent to the Hoosat developers. Status checked against GitHub on 13 December 2026.
+Every change we have sent to the Hoosat developers. Status checked against GitHub on 15 December 2026.
 
 | Mark | Meaning |
 |---|---|
@@ -10,7 +10,7 @@ Every change we have sent to the Hoosat developers. Status checked against GitHu
 | 🧪 Being tested | Fix written; being measured before it is sent |
 | 📝 Proposed | Written up here; not yet sent |
 
-Totals on 13 December 2026: HTND pull requests 65 released, 5 in review, 1 closed; HTND issues 5 in review, 6 closed; bridge pull requests 4 released, 4 in review; htn-explorer pull requests 3 merged; htn-rest-server pull requests 1 merged; htn-socket-server pull requests 1 in review; dnsseeder pull requests 2 merged.
+Totals on 15 December 2026: HTND pull requests 65 released, 1 merged, 4 in review, 1 closed; HTND issues 5 in review, 6 closed; bridge pull requests 4 released, 4 in review; htn-explorer pull requests 3 merged; htn-rest-server pull requests 1 merged; htn-socket-server pull requests 1 in review; dnsseeder pull requests 2 merged.
 
 ## By release
 
@@ -238,7 +238,7 @@ Totals on 13 December 2026: HTND pull requests 65 released, 5 in review, 1 close
 | A new `protect` command moves the HTN on a wallet's Schnorr or ECDSA addresses to a new ML-DSA-44 address of the same wallet. It shows the plan first and checks every transaction before signing | ✅ Released | v2.19.3 | [HTND#142](https://github.com/HoosatNetwork/HTND/pull/142) |
 | The 2.19.3 wallet code builds again after #141 and #142 were merged together: a duplicated call left by the merge is removed | ✅ Released | v2.19.3 | [HTND#143](https://github.com/HoosatNetwork/HTND/pull/143) |
 | `protect` checks every transaction against the wallet daemon's own fee rule before signing, refuses anything but a plain payment, and drops the smallest coin when a compound cannot pay its fee | ✅ Released | v2.19.3 | [HTND#145](https://github.com/HoosatNetwork/HTND/pull/145) |
-| `balance -v` lists only addresses that hold or await coins, instead of a blank row for every watched address form (a new address showed three empty rows until the daemon restarted) | 🔄 In review | — | [HTND#150](https://github.com/HoosatNetwork/HTND/pull/150) |
+| `balance -v` lists only addresses that hold or await coins, instead of a blank row for every watched address form (a new address showed three empty rows until the daemon restarted) | 🔀 Merged | 2.20.1 | [HTND#150](https://github.com/HoosatNetwork/HTND/pull/150) |
 | Proposal: turn the full test suite back on for pull requests in small steps, add a separate run of the long tests, keep the Go version and CI actions current, and a routine any contributor can follow when a test fails | 🔄 In review | — | [HTND#115](https://github.com/HoosatNetwork/HTND/issues/115) |
 | The explorer's socket server keeps reading new blocks while it fetches block details, so it no longer falls behind and gets disconnected during catch-up | 🔄 In review | — | [htn-socket-server#1](https://github.com/HoosatNetwork/htn-socket-server/pull/1) |
 | Open explorer pages rejoin live updates after a reconnect, so new blocks keep arriving without a page reload | 🔀 Merged | main | [htn-explorer#12](https://github.com/HoosatNetwork/htn-explorer/pull/12) |
