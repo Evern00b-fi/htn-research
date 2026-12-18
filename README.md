@@ -103,11 +103,11 @@ stopping a busy node, a safe pruning clean-up, 342.9 MB less memory per node) an
   answers, and locks its address book while it counts addresses
   ([dnsseeder #1](https://github.com/HoosatNetwork/dnsseeder/pull/1),
   [dnsseeder #2](https://github.com/HoosatNetwork/dnsseeder/pull/2)).
-- 🔀 / 🔄 **Explorer.** Merged: open explorer pages rejoin live updates after a reconnect and keep the blocks they
+- 🔀 Merged — **Explorer.** Open explorer pages rejoin live updates after a reconnect and keep the blocks they
   already show ([htn-explorer #12](https://github.com/HoosatNetwork/htn-explorer/pull/12),
-  [htn-explorer #13](https://github.com/HoosatNetwork/htn-explorer/pull/13)), and the Addresses page shows the
+  [htn-explorer #13](https://github.com/HoosatNetwork/htn-explorer/pull/13)), the Addresses page shows the
   post-quantum address share ([htn-explorer #14](https://github.com/HoosatNetwork/htn-explorer/pull/14),
-  [htn-rest-server #7](https://github.com/HoosatNetwork/htn-rest-server/pull/7)). In review: the socket server no
+  [htn-rest-server #7](https://github.com/HoosatNetwork/htn-rest-server/pull/7)), and the socket server no
   longer falls behind during catch-up ([htn-socket-server #1](https://github.com/HoosatNetwork/htn-socket-server/pull/1)).
 - 🔄 **Smaller fixes:** a script-builder fix
   ([#63](https://github.com/HoosatNetwork/HTND/pull/63)), a proposal to turn the full test suite back on in CI
