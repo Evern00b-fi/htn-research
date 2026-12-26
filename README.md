@@ -16,7 +16,7 @@ developers can accept or reject on its own. The Hoosat developers decide what go
 
 ## What is better now
 
-The latest releases are **HTND v2.19.3** (9 December 2026) and **htn-stratum-bridge v1.9.0** (8 November 2026).
+The latest releases are **HTND v2.19.4** (26 December 2026) and **htn-stratum-bridge v1.9.0** (8 November 2026).
 Update to get these changes.
 
 **Mining**
@@ -62,12 +62,13 @@ Update to get these changes.
   ([#109](https://github.com/HoosatNetwork/HTND/pull/109)). The list of changed coins is prepared only when a client
   has subscribed to it, so no work is spent on it after every block when nobody listens
   ([#112](https://github.com/HoosatNetwork/HTND/pull/112)).
+- ✅ Released in v2.19.4 — **Long chain answers in pages.** A chain request returns at most 10,000 added blocks
+  by default and says when more remain ([#152](https://github.com/HoosatNetwork/HTND/pull/152), started by QbaWr).
 
-Earlier releases (v2.19.1 also: the wallet pays at least the minimum relay fee, so heavy ML-DSA multisig spends
-are accepted, and a test-mode node starts again; v2.19.0: a mining bridge is signed up for new jobs again after the
-node restarts, the log shows the memory settings in effect, and ML-DSA signature checks count toward the mempool limit;
+Earlier releases (v2.19.1 also: the wallet pays at least the minimum relay fee; v2.19.0: a mining bridge
+gets new jobs again after the node restarts, and ML-DSA signature checks count toward the mempool limit;
 v2.18.3: a shorter pruning pause, no needless mini re-syncs, cleaner shutdowns, the same
-proof-of-work result on every CPU, a storage health summary in the log and smaller fixes; v2.18.2: no crash when
+proof-of-work result on every CPU and smaller fixes; v2.18.2: no crash when
 stopping a busy node, a safe pruning clean-up, 342.9 MB less memory per node) and every change in detail:
 [CHANGES.md](CHANGES.md#by-release).
 
