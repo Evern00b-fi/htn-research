@@ -175,6 +175,9 @@ HTND#77 and HTND#82 belong to HTN-40; both are listed in the table above).
 | [htn-db-filler-go#1](https://github.com/HoosatNetwork/htn-db-filler-go/pull/1) | Go database filler: keep the acceptance of a transaction that arrives again in another block | Submitted 2026-12-26 — open |
 | [htn-db-filler-go#2](https://github.com/HoosatNetwork/htn-db-filler-go/pull/2) | Go database filler: keep the virtual chain moving when a node limits the length of its answers | Submitted 2026-12-26 — open |
 | [htn-db-filler-go#3](https://github.com/HoosatNetwork/htn-db-filler-go/pull/3) | Go database filler: store the transactions of a block before the block | Submitted 2026-12-26 — open |
+| [htn-db-filler-go#4](https://github.com/HoosatNetwork/htn-db-filler-go/pull/4) | Go database filler: open a new gRPC stream after the old one fails | Submitted 2026-12-26 — open |
+| [htn-db-filler-go#5](https://github.com/HoosatNetwork/htn-db-filler-go/pull/5) | Go database filler: ask the node again whether it is synced while waiting for it | Submitted 2026-12-26 — open |
+| [htn-db-filler-go#6](https://github.com/HoosatNetwork/htn-db-filler-go/pull/6) | Go database filler: continue the block walk only from a block whose past is stored | Submitted 2026-12-26 — open |
 
 ## Not included (not yet decision-ready)
 

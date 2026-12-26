@@ -10,7 +10,7 @@ Every change we have sent to the Hoosat developers. Status checked against GitHu
 | 🧪 Being tested | Fix written; being measured before it is sent |
 | 📝 Proposed | Written up here; not yet sent |
 
-Totals on 26 December 2026: HTND pull requests 65 released, 1 merged, 6 in review, 1 closed; HTND issues 5 in review, 6 closed; bridge pull requests 4 released, 4 in review; htn-db-filler-go pull requests 3 in review; htn-db-filler pull requests 1 in review; htn-explorer pull requests 3 merged; htn-rest-server pull requests 1 merged; htn-socket-server pull requests 1 merged; dnsseeder pull requests 2 merged.
+Totals on 26 December 2026: HTND pull requests 65 released, 1 merged, 6 in review, 1 closed; HTND issues 5 in review, 6 closed; bridge pull requests 4 released, 4 in review; htn-db-filler-go pull requests 6 in review; htn-db-filler pull requests 1 in review; htn-explorer pull requests 3 merged; htn-rest-server pull requests 1 merged; htn-socket-server pull requests 1 merged; dnsseeder pull requests 2 merged.
 
 ## By release
 
@@ -252,6 +252,9 @@ Totals on 26 December 2026: HTND pull requests 65 released, 1 merged, 6 in revie
 | The Go database filler keeps the acceptance of a transaction that arrives again in another block | 🔄 In review | — | [htn-db-filler-go#1](https://github.com/HoosatNetwork/htn-db-filler-go/pull/1) |
 | The Go database filler keeps marking transactions as accepted when a node limits the length of its chain answers | 🔄 In review | — | [htn-db-filler-go#2](https://github.com/HoosatNetwork/htn-db-filler-go/pull/2) |
 | The Go database filler stores the transactions of a block before the block, so none misses its acceptance, and keeps them when storing them fails | 🔄 In review | — | [htn-db-filler-go#3](https://github.com/HoosatNetwork/htn-db-filler-go/pull/3) |
+| The Go database filler opens a new connection to its node after the node was restarted, instead of failing every request until it is restarted too | 🔄 In review | — | [htn-db-filler-go#4](https://github.com/HoosatNetwork/htn-db-filler-go/pull/4) |
+| The Go database filler starts as soon as its node is synced, also when the node was not synced yet when the filler was started | 🔄 In review | — | [htn-db-filler-go#5](https://github.com/HoosatNetwork/htn-db-filler-go/pull/5) |
+| The Go database filler stores every block after a reorganisation, or after its node fell behind and caught up | 🔄 In review | — | [htn-db-filler-go#6](https://github.com/HoosatNetwork/htn-db-filler-go/pull/6) |
 
 ## Proposed, not yet sent
 
