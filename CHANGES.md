@@ -1,6 +1,6 @@
 # Changes by area
 
-Every change we have sent to the Hoosat developers. Status checked against GitHub on 23 December 2026.
+Every change we have sent to the Hoosat developers. Status checked against GitHub on 26 December 2026.
 
 | Mark | Meaning |
 |---|---|
@@ -10,7 +10,7 @@ Every change we have sent to the Hoosat developers. Status checked against GitHu
 | 🧪 Being tested | Fix written; being measured before it is sent |
 | 📝 Proposed | Written up here; not yet sent |
 
-Totals on 23 December 2026: HTND pull requests 65 released, 1 merged, 5 in review, 1 closed; HTND issues 5 in review, 6 closed; bridge pull requests 4 released, 4 in review; htn-explorer pull requests 3 merged; htn-rest-server pull requests 1 merged; htn-socket-server pull requests 1 merged; dnsseeder pull requests 2 merged.
+Totals on 26 December 2026: HTND pull requests 65 released, 1 merged, 6 in review, 1 closed; HTND issues 5 in review, 6 closed; bridge pull requests 4 released, 4 in review; htn-db-filler-go pull requests 3 in review; htn-db-filler pull requests 1 in review; htn-explorer pull requests 3 merged; htn-rest-server pull requests 1 merged; htn-socket-server pull requests 1 merged; dnsseeder pull requests 2 merged.
 
 ## By release
 
@@ -241,12 +241,17 @@ Totals on 23 December 2026: HTND pull requests 65 released, 1 merged, 5 in revie
 | `balance -v` lists only addresses that hold or await coins, instead of a blank row for every watched address form (a new address showed three empty rows until the daemon restarted) | 🔀 Merged | 2.20.1 | [HTND#150](https://github.com/HoosatNetwork/HTND/pull/150) |
 | After an initial sync, the node brings its view of the chain up to the blocks it just downloaded, instead of reporting the sync finished while that view is still far behind | 🔄 In review | — | [HTND#151](https://github.com/HoosatNetwork/HTND/pull/151) |
 | `GetVirtualSelectedParentChainFromBlock` answers with at most 10,000 added chain blocks by default (`--rpc-max-chain-blocks`, 0 = no limit) and marks a cut answer, so a client reads a long chain in pages. A transaction status search that cannot check the whole chain says so instead of reporting the transaction as pending. Pull request opened by the maintainer; 2 of its commits are by QbaWr and 12 by us | ✅ Released | v2.19.4 | [HTND#152](https://github.com/HoosatNetwork/HTND/pull/152) |
+| A transaction status request answers "unknown" when the node could not read its chain, instead of reporting an accepted transaction as pending, rejected or not found | 🔄 In review | — | [HTND#153](https://github.com/HoosatNetwork/HTND/pull/153) |
 | Proposal: turn the full test suite back on for pull requests in small steps, add a separate run of the long tests, keep the Go version and CI actions current, and a routine any contributor can follow when a test fails | 🔄 In review | — | [HTND#115](https://github.com/HoosatNetwork/HTND/issues/115) |
 | The explorer's socket server keeps reading new blocks while it fetches block details, so it no longer falls behind and gets disconnected during catch-up | 🔀 Merged | main | [htn-socket-server#1](https://github.com/HoosatNetwork/htn-socket-server/pull/1) |
 | Open explorer pages rejoin live updates after a reconnect, so new blocks keep arriving without a page reload | 🔀 Merged | main | [htn-explorer#12](https://github.com/HoosatNetwork/htn-explorer/pull/12) |
 | After a reconnect, open explorer pages keep the blocks they already show instead of dropping back to the socket server's last 10 | 🔀 Merged | main | [htn-explorer#13](https://github.com/HoosatNetwork/htn-explorer/pull/13) |
 | The explorer's Addresses page shows how many addresses and how much HTN use post-quantum (ML-DSA) addresses | 🔀 Merged | main | [htn-explorer#14](https://github.com/HoosatNetwork/htn-explorer/pull/14) |
 | A new REST endpoint, `GET /addresses/types/summary`, returns the address count and balance per address type | 🔀 Merged | main | [htn-rest-server#7](https://github.com/HoosatNetwork/htn-rest-server/pull/7) |
+| The explorer's database filler (Python) keeps marking transactions as accepted when a node limits the length of its chain answers, the default since HTND v2.19.4 | 🔄 In review | — | [htn-db-filler#18](https://github.com/HoosatNetwork/htn-db-filler/pull/18) |
+| The Go database filler keeps the acceptance of a transaction that arrives again in another block | 🔄 In review | — | [htn-db-filler-go#1](https://github.com/HoosatNetwork/htn-db-filler-go/pull/1) |
+| The Go database filler keeps marking transactions as accepted when a node limits the length of its chain answers | 🔄 In review | — | [htn-db-filler-go#2](https://github.com/HoosatNetwork/htn-db-filler-go/pull/2) |
+| The Go database filler stores the transactions of a block before the block, so none misses its acceptance, and keeps them when storing them fails | 🔄 In review | — | [htn-db-filler-go#3](https://github.com/HoosatNetwork/htn-db-filler-go/pull/3) |
 
 ## Proposed, not yet sent
 

@@ -110,7 +110,7 @@ stopping a busy node, a safe pruning clean-up, 342.9 MB less memory per node) an
   post-quantum address share ([htn-explorer #14](https://github.com/HoosatNetwork/htn-explorer/pull/14),
   [htn-rest-server #7](https://github.com/HoosatNetwork/htn-rest-server/pull/7)), and the socket server no
   longer falls behind during catch-up ([htn-socket-server #1](https://github.com/HoosatNetwork/htn-socket-server/pull/1)).
-- 🔄 **Smaller fixes:** a script-builder fix
+- 🔄 **Smaller fixes:** [database filler fixes](CHANGES.md), a script-builder fix
   ([#63](https://github.com/HoosatNetwork/HTND/pull/63)), a proposal to turn the full test suite back on in CI
   with a routine any contributor can follow ([#115](https://github.com/HoosatNetwork/HTND/issues/115)) and a proposal that a node already listening for RPC on its
   own address and the default port still starts with the new RPC allow list

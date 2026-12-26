@@ -160,6 +160,7 @@ HTND#77 and HTND#82 belong to HTN-40; both are listed in the table above).
 | [HTND#150](https://github.com/HoosatNetwork/HTND/pull/150) | htnwallet: hide empty rows in balance -v | Merged 2026-12-14 into 2.20.1 (4564cbc38) |
 | [HTND#151](https://github.com/HoosatNetwork/HTND/pull/151) | Resolve virtual after IBD bodies inserted without a virtual update | Submitted 2026-12-22 — open |
 | [HTND#152](https://github.com/HoosatNetwork/HTND/pull/152) | 2.19.4: bounded and paged GetVirtualSelectedParentChainFromBlock (maintainer's pull request with commits by QbaWr and us) | Merged 2026-12-26 into master (37e4b29a2) — released in v2.19.4 (26 December 2026) |
+| [HTND#153](https://github.com/HoosatNetwork/HTND/pull/153) | Answer inconclusive when a transaction status search could not read the chain | Submitted 2026-12-26 — open |
 | [bridge#16](https://github.com/HoosatNetwork/htn-stratum-bridge/pull/16) | Register for new-template notifications again after the node restarts | Submitted 2026-11-02 — open |
 | [bridge#19](https://github.com/HoosatNetwork/htn-stratum-bridge/pull/19) | Keep the address when a worker name follows another separator | Submitted 2026-11-21 — open |
 | [bridge#20](https://github.com/HoosatNetwork/htn-stratum-bridge/pull/20) | Answer an invalid wallet with a JSON-RPC error before closing | Submitted 2026-11-21 — open |
@@ -170,6 +171,10 @@ HTND#77 and HTND#82 belong to HTN-40; both are listed in the table above).
 | [htn-explorer#13](https://github.com/HoosatNetwork/htn-explorer/pull/13) | Explorer: keep the shown blocks when the last-blocks reply arrives again | Merged 2026-11-25 into main (05fa19eee) |
 | [htn-explorer#14](https://github.com/HoosatNetwork/htn-explorer/pull/14) | Explorer: show the share of post-quantum (ML-DSA) addresses | Merged 2026-12-09 into main (6fa5601cf) |
 | [htn-rest-server#7](https://github.com/HoosatNetwork/htn-rest-server/pull/7) | REST server: add GET /addresses/types/summary, balances per address type | Merged 2026-12-09 into main (a9f97b71a) |
+| [htn-db-filler#18](https://github.com/HoosatNetwork/htn-db-filler/pull/18) | Database filler: keep the virtual chain moving when a node limits the length of its answers | Submitted 2026-12-26 — open |
+| [htn-db-filler-go#1](https://github.com/HoosatNetwork/htn-db-filler-go/pull/1) | Go database filler: keep the acceptance of a transaction that arrives again in another block | Submitted 2026-12-26 — open |
+| [htn-db-filler-go#2](https://github.com/HoosatNetwork/htn-db-filler-go/pull/2) | Go database filler: keep the virtual chain moving when a node limits the length of its answers | Submitted 2026-12-26 — open |
+| [htn-db-filler-go#3](https://github.com/HoosatNetwork/htn-db-filler-go/pull/3) | Go database filler: store the transactions of a block before the block | Submitted 2026-12-26 — open |
 
 ## Not included (not yet decision-ready)
 
