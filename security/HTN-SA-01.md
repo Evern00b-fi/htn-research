@@ -2,7 +2,7 @@
 
 | Severity | Affected | Fixed in | CVE |
 |---|---|---|---|
-| High (CVSS 3.1: 7.5) | HTND v1.0.0 to v2.18.1 | v2.18.2 | (pending) |
+| High (CVSS 3.1: 7.5) | HTND v1.0.0 to v2.18.1 | v2.18.2 | CVE-2026-162870 |
 
 **What was wrong.** When HTND received a message of one particular type, the code that converts it into the
 node's internal format called itself instead of the next step, endlessly. The Go runtime stops a program whose

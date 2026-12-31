@@ -2,7 +2,7 @@
 
 | Severity | Affected | Fixed in | CVE |
 |---|---|---|---|
-| High (CVSS 3.1: 7.5) | htn-stratum-bridge V1.0.0 to v1.8.0 | v1.8.1 | (pending) |
+| High (CVSS 3.1: 7.5) | htn-stratum-bridge V1.0.0 to v1.8.0 | v1.8.1 | CVE-2026-162876 |
 
 **What was wrong.** The bridge shortened over-long miner addresses at a fixed byte position. That could cut a
 multi-byte character in half. The broken text was then used as a label in the bridge's statistics, the

@@ -2,7 +2,7 @@
 
 | Severity | Affected | Fixed in | CVE |
 |---|---|---|---|
-| High (CVSS 3.1: 7.5) | HTND v2.0.0 to v2.18.2, and v1.8.2 | v2.18.3 | (pending) |
+| High (CVSS 3.1: 7.5) | HTND v2.0.0 to v2.18.2, and v1.8.2 | v2.18.3 | CVE-2026-162866 |
 
 **What was wrong.** A block header carries a time stamp. HTND accepted any value from the network, including
 negative and out-of-range ones. When the node then computed the block's hash, the code refused such a value and

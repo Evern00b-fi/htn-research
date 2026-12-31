@@ -2,7 +2,7 @@
 
 | Severity | Affected | Fixed in | CVE |
 |---|---|---|---|
-| High (CVSS 3.1: 8.2) | HTND v1.0.0 to v2.18.1 | v2.18.2 | (pending) |
+| High (CVSS 3.1: 8.2) | HTND v1.0.0 to v2.18.1 | v2.18.2 | CVE-2026-162871 |
 
 **What was wrong.** Without an explicit `--rpclisten` setting, HTND opened its RPC port on every network
 interface, not only on the local machine. RPC has no password. The node guide also said that `--saferpc`
